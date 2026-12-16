@@ -1,0 +1,26 @@
+{
+  "formatVersion": 1,
+  "updated": "2026-12-16T14:32:25Z",
+  "base": "https://raw.githubusercontent.com/yousef100eg/runa-voices-beta/main/",
+  "packs": [
+    { "id": "en-gb-dict", "kind": "language", "name": "English, British", "displayName": "English, British", "language": "eng",
+      "locale": "en-GB", "codepage": 1252, "family": "bre", "engineImage": "rs_image.bin",
+      "file": "lang-en-gb-1.zip", "version": 1, "sizeBytes": 5210805, "unpackedBytes": 12200000,
+      "sha256": "263c52e77d452b7b7a4a4dc883ffd8fda7aa08252a49ffbade916410b7990ae9" },
+    { "id": "adam", "kind": "voice", "name": "Adam", "displayName": "Adam, British English", "language": "eng",
+      "locale": "en-GB", "codepage": 1252, "family": "bre", "engineImage": "rs_image.bin",
+      "file": "voice-Adam-1.zip", "version": 1, "sizeBytes": 6731643, "unpackedBytes": 7700000,
+      "sha256": "c23fb82d3bedee7cec2f4b0fe1c41063fc09cbc7eee95065c52ae0a532a455f3",
+      "requires": ["en-gb-dict"] },
+    { "id": "alice", "kind": "voice", "name": "Alice", "displayName": "Alice, British English", "language": "eng",
+      "locale": "en-GB", "codepage": 1252, "family": "bre", "engineImage": "rs_image.bin",
+      "file": "voice-Alice-1.zip", "version": 1, "sizeBytes": 6719751, "unpackedBytes": 7700000,
+      "sha256": "00f4b4f08bdf46538a1ede06267c9d1cab9ec0235adb74bc86d80ac59edfa192",
+      "requires": ["en-gb-dict"] },
+    { "id": "bridget", "kind": "voice", "name": "Bridget", "displayName": "Bridget, British English", "language": "eng",
+      "locale": "en-GB", "codepage": 1252, "family": "bre", "engineImage": "rs_image.bin",
+      "file": "voice-Bridget-1.zip", "version": 1, "sizeBytes": 6734406, "unpackedBytes": 7700000,
+      "sha256": "81238b69c3d6afef3e53e2d49c45ae47068795db466ea4e2b5960ee5fafa7deb",
+      "requires": ["en-gb-dict"] }
+  ]
+}
